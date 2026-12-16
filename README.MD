@@ -1,73 +1,66 @@
-# Hello, I'm CreationWong 👋
+# CreationWong
 
-I'm a developer and computer networking student interested in **Full-Stack Development, networking, desktop applications, automation, and system-level technologies**.
-
-I enjoy building practical projects and learning technologies through hands-on experience.
+Developer & Computer Networking Student. Building full-stack applications, desktop software, compilers, and self-hosted network infrastructure.
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 ### Languages
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-18181B?style=flat-square&logo=cplusplus&logoColor=00599C)
+![Rust](https://img.shields.io/badge/Rust-18181B?style=flat-square&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-18181B?style=flat-square&logo=go&logoColor=00ADD8)
+![C%23](https://img.shields.io/badge/C%23-18181B?style=flat-square&logo=csharp&logoColor=512BD4)
+![Java](https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB)
 
 ### Frontend & Desktop
+![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-18181B?style=flat-square&logo=tauri&logoColor=24C8D8)
+![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=1572B6)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=black)
-
-### Backend & Tools
-
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![OpenJDK](https://img.shields.io/badge/OpenJDK-437291?style=for-the-badge&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+### Backend & Infrastructure
+![.NET](https://img.shields.io/badge/.NET-18181B?style=flat-square&logo=dotnet&logoColor=512BD4)
+![Node.js](https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=339933)
+![Linux](https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux&logoColor=FCC624)
+![NixOS](https://img.shields.io/badge/NixOS-18181B?style=flat-square&logo=nixos&logoColor=5277C3)
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032)
+![CMake](https://img.shields.io/badge/CMake-18181B?style=flat-square&logo=cmake&logoColor=064F8C)
+![LaTeX](https://img.shields.io/badge/LaTeX-18181B?style=flat-square&logo=latex&logoColor=008080)
 
 ---
 
-## 🌐 DN42
+## DN42 Network
 
-![DN42](https://img.shields.io/badge/DN42-AS4242422460-2F6F9F?style=for-the-badge)
+![DN42](https://img.shields.io/badge/DN42-AS4242422460-2F6F9F?style=flat-square)
 
-- **ASN:** `AS4242422460`
-- **Node:** Tokyo, Japan
+| Attribute | Details |
+| :--- | :--- |
+| **ASN** | `AS4242422460` |
+| **Location** | Tokyo, Japan |
+| **Contact** | DN42-registered email only |
 
-### Peering
+### Peering Policy
 
-Peering requests are accepted **via DN42-registered email only**.
-
-Please include:
-
+Peering requests are accepted **via DN42-registered email only**. Please include:
 - Your **DN42 ASN**
-- Required **WireGuard information**
+- Required **WireGuard parameters** (Public Key, Endpoint, Tunnel IPv6/IPv4)
 
-**Unsolicited peering requests from Mainland China nodes are not accepted.**  
-Mainland China nodes may still peer with me by prior invitation or arrangement.
+> **Note:** Unsolicited peering requests from Mainland China nodes are not accepted. Nodes in Mainland China may still peer by prior invitation or arrangement.
 
 ---
 
-## 🌐 Find Me
+## Links & Support
 
 - **Website:** [www.creationwong.xyz](https://www.creationwong.xyz)
-- **X:** [@CreationWong](https://x.com/CreationWong)
+- **X (Twitter):** [@CreationWong](https://x.com/CreationWong)
 - **Bilibili:** [CreationWong](https://space.bilibili.com/609256988)
-- **Telegram Channel:** [@creationwong_xyz](https://t.me/creationwong_xyz)
-
----
-
-## ❤️ Support
-
-- **爱发电:** [CreationWong](https://afdian.com/a/creationwong)
+- **Telegram:** [@creationwong_xyz](https://t.me/creationwong_xyz)
+- **Sponsor (爱发电):** [CreationWong](https://afdian.com/a/creationwong)
 
 ---
 
